@@ -1,6 +1,10 @@
-# WaaS MCP
+<h1 align="center">WaaS MCP</h1>
 
-MCP server for [Work at a Startup](https://www.workatastartup.com) — YC's job board (**WaaS**). Search jobs, read listings, inspect what each application needs, and submit with dry-run safety by default.
+<p align="center">Search and apply to YC startup jobs from your assistant.</p>
+
+<img src=".github/images/banner.png" width="100%" alt="WaaS MCP">
+
+An MCP server for [Work at a Startup](https://www.workatastartup.com), YC's job board. Search jobs, read listings, inspect what each application needs, and submit, with dry runs by default.
 
 > `waas.com` is a parked domain. This targets **workatastartup.com**.
 
