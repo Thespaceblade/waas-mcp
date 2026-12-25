@@ -1,8 +1,10 @@
-<h1 align="center">WaaS MCP</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="WaaS MCP: search and apply to YC startup jobs from your assistant">
+</picture>
 
 <p align="center">Search and apply to YC startup jobs from your assistant.</p>
-
-<img src=".github/images/banner.png" width="100%" alt="WaaS MCP">
 
 An MCP server for [Work at a Startup](https://www.workatastartup.com), YC's job board. Search jobs, read listings, inspect what each application needs, and submit, with dry runs by default.
 
